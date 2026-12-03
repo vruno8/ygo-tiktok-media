@@ -1,0 +1,2412 @@
+{
+ "fuente": "https://ygoprodeck.com/tournament/ridgeland-wcq-regional-5401",
+ "titulo": "Ridgeland WCQ Regional - Yu-Gi-Oh! Tournament - YGOPRODeck",
+ "listas": [
+  {
+   "url": "https://ygoprodeck.com/deck/unchained-747372",
+   "deck": "Unchained",
+   "jugador": "Joshua Dupre",
+   "posicion": "Winner",
+   "main": {
+    "declarado": 40,
+    "cartas": [
+     {
+      "id": "41165831",
+      "nombre": "Unchained Soul of Sharvara",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "88554436",
+      "nombre": "Unchained Soul of Shyama",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "1966438",
+      "nombre": "Abominable Unchained Soul",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "68625623",
+      "nombre": "Unchained Zealot - Kamra",
+      "tipo": "Effect Monster",
+      "copias": 2,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "31531914",
+      "nombre": "Unchained Oni of Shyma",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "95136979",
+      "nombre": "Unchained Oni of Shara",
+      "tipo": "Effect Monster",
+      "copias": 2,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "26236560",
+      "nombre": "Unchained Twins - Aruha",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "53624265",
+      "nombre": "Unchained Twins - Rakea",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "31588572",
+      "nombre": "Unchained Twins - Sarama",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "42141493",
+      "nombre": "Mulcharmy Fuwalos",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Mulcharmy",
+      "estado_actual": null
+     },
+     {
+      "id": "84192580",
+      "nombre": "Mulcharmy Purulia",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Mulcharmy",
+      "estado_actual": null
+     },
+     {
+      "id": "14558128",
+      "nombre": "Ash Blossom & Joyous Spring",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": "Yo-kai Girl",
+      "estado_actual": null
+     },
+     {
+      "id": "94145021",
+      "nombre": "Droll & Lock Bird",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "27412542",
+      "nombre": "Abomination's Prison",
+      "tipo": "Normal Spell",
+      "copias": 3,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "67803035",
+      "nombre": "Reincarnation of the Unchained",
+      "tipo": "Continuous Spell",
+      "copias": 3,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "2729965",
+      "nombre": "Hey, Space Trunade!",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": "Cyclone",
+      "estado_actual": null
+     },
+     {
+      "id": "66236707",
+      "nombre": "Gordian Slicer",
+      "tipo": "Normal Spell",
+      "copias": 2,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "35269904",
+      "nombre": "Triple Tactics Thrust",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "93898740",
+      "nombre": "Unchained Hunger",
+      "tipo": "Normal Trap",
+      "copias": 1,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "80801743",
+      "nombre": "Abominable Chamber of the Unchained",
+      "tipo": "Normal Trap",
+      "copias": 1,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "53417695",
+      "nombre": "Escape of the Unchained",
+      "tipo": "Normal Trap",
+      "copias": 1,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     }
+    ]
+   },
+   "extra": {
+    "declarado": 15,
+    "cartas": [
+     {
+      "id": "24269961",
+      "nombre": "Unchained Soul Lord of Yama",
+      "tipo": "Link Effect Monster",
+      "copias": 3,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "94014327",
+      "nombre": "Unchained Firelord of Yama",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "21419436",
+      "nombre": "Unchained Soul of Abominable Rage",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "67680512",
+      "nombre": "Unchained Soul of Rage",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "93084621",
+      "nombre": "Unchained Soul of Anguish",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "29479265",
+      "nombre": "Unchained Abomination",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     },
+     {
+      "id": "38342335",
+      "nombre": "Knightmare Unicorn",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Knightmare",
+      "estado_actual": null
+     },
+     {
+      "id": "4731783",
+      "nombre": "A Bao A Qu, the Lightless Shadow",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "98127546",
+      "nombre": "Underworld Goddess of the Closed World",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "71607202",
+      "nombre": "Muckraker From the Underworld",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "From the Underworld",
+      "estado_actual": null
+     },
+     {
+      "id": "29301450",
+      "nombre": "S:P Little Knight",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "46772449",
+      "nombre": "Evilswarm Exciton Knight",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "Lswarm",
+      "estado_actual": null
+     },
+     {
+      "id": "93039339",
+      "nombre": "Super Starslayer TY-PHON - Sky Crisis",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     }
+    ]
+   },
+   "side": {
+    "declarado": 15,
+    "cartas": [
+     {
+      "id": "24203749",
+      "nombre": "The Great Gallant Bandit",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "66236707",
+      "nombre": "Gordian Slicer",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "4227096",
+      "nombre": "Mistaken Arrest",
+      "tipo": "Quick-Play Spell",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "35269904",
+      "nombre": "Triple Tactics Thrust",
+      "tipo": "Normal Spell",
+      "copias": 2,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "98476659",
+      "nombre": "Pot of Sloth",
+      "tipo": "Normal Spell",
+      "copias": 2,
+      "arquetipo": "Greed",
+      "estado_actual": null
+     },
+     {
+      "id": "40366667",
+      "nombre": "Dominus Impulse",
+      "tipo": "Normal Trap",
+      "copias": 3,
+      "arquetipo": "Dominus",
+      "estado_actual": null
+     },
+     {
+      "id": "53417695",
+      "nombre": "Escape of the Unchained",
+      "tipo": "Normal Trap",
+      "copias": 1,
+      "arquetipo": "Unchained",
+      "estado_actual": null
+     }
+    ]
+   },
+   "pais": "United States",
+   "arquetipo_pagina": "Unchained",
+   "top8": true,
+   "afectadas": [
+    {
+     "nombre": "Droll & Lock Bird",
+     "seccion": "main",
+     "copias": 1,
+     "estado_api": "Limited",
+     "cambio_19_10": "Limited",
+     "coincide": true
+    }
+   ]
+  },
+  {
+   "url": "https://ygoprodeck.com/deck/ars-magna-toon-747407",
+   "deck": "Ars Magna Toon",
+   "jugador": "Nick Fox",
+   "posicion": "Runner-Up",
+   "main": {
+    "declarado": 42,
+    "cartas": [
+     {
+      "id": "45536531",
+      "nombre": "Funny Dark Rabbit",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "72921536",
+      "nombre": "Animimicat",
+      "tipo": "Effect Monster",
+      "copias": 2,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "34314989",
+      "nombre": "Dark-Eyes Illusionist Faceless Mage",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "8915275",
+      "nombre": "Evil Box",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "90875418",
+      "nombre": "Theorealized Medius",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Medius",
+      "estado_actual": null
+     },
+     {
+      "id": "36270527",
+      "nombre": "Ars Magna the Finite and the Infinite",
+      "tipo": "Effect Monster",
+      "copias": 2,
+      "arquetipo": "Ars Magna",
+      "estado_actual": null
+     },
+     {
+      "id": "99753860",
+      "nombre": "Ars Magna the Division and the Union",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Ars Magna",
+      "estado_actual": null
+     },
+     {
+      "id": "62368221",
+      "nombre": "Ars Magna the Corruption and the Purification",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Ars Magna",
+      "estado_actual": null
+     },
+     {
+      "id": "42141493",
+      "nombre": "Mulcharmy Fuwalos",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Mulcharmy",
+      "estado_actual": null
+     },
+     {
+      "id": "84192580",
+      "nombre": "Mulcharmy Purulia",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Mulcharmy",
+      "estado_actual": null
+     },
+     {
+      "id": "14558128",
+      "nombre": "Ash Blossom & Joyous Spring",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": "Yo-kai Girl",
+      "estado_actual": null
+     },
+     {
+      "id": "59438930",
+      "nombre": "Ghost Ogre & Snow Rabbit",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "94145021",
+      "nombre": "Droll & Lock Bird",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "97268402",
+      "nombre": "Effect Veiler",
+      "tipo": "Tuner Effect Monster",
+      "copias": 2,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "7293697",
+      "nombre": "Perfect Toon World",
+      "tipo": "Field Spell",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "91500017",
+      "nombre": "Toon Bookmark",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": "Toon",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "89997728",
+      "nombre": "Toon Table of Contents",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": "Toon",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "37279096",
+      "nombre": "Ars Magna \"Citrinitas\"",
+      "tipo": "Continuous Spell",
+      "copias": 2,
+      "arquetipo": "Ars Magna",
+      "estado_actual": null
+     },
+     {
+      "id": "32236916",
+      "nombre": "Rainbow Bridge Bifrost",
+      "tipo": "Normal Spell",
+      "copias": 2,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "25661743",
+      "nombre": "Prohibited Power Patron Portal - Terminus",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": "Power Patron",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "73628505",
+      "nombre": "Terraforming",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "10045474",
+      "nombre": "Infinite Impermanence",
+      "tipo": "Normal Trap",
+      "copias": 2,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "53094821",
+      "nombre": "Toon Terror",
+      "tipo": "Counter Trap",
+      "copias": 1,
+      "arquetipo": "Toon",
+      "estado_actual": null
+     },
+     {
+      "id": "34298391",
+      "nombre": "Mind Scan",
+      "tipo": "Continuous Trap",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     }
+    ]
+   },
+   "extra": {
+    "declarado": 15,
+    "cartas": [
+     {
+      "id": "65848113",
+      "nombre": "DoomZ XIII Over - Graflareio",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "DoomZ",
+      "estado_actual": null
+     },
+     {
+      "id": "31010081",
+      "nombre": "DoomZ Break - Diactorus",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "DoomZ",
+      "estado_actual": null
+     },
+     {
+      "id": "68231287",
+      "nombre": "Jupiter the Power Patron of Destruction",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "Power Patron",
+      "estado_actual": null
+     },
+     {
+      "id": "8165596",
+      "nombre": "Number 90: Galaxy-Eyes Photon Lord",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "Galaxy-Eyes",
+      "estado_actual": null
+     },
+     {
+      "id": "73082255",
+      "nombre": "The Zombie Vampire",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "Vampire",
+      "estado_actual": null
+     },
+     {
+      "id": "27184601",
+      "nombre": "Artmage Diactorus",
+      "tipo": "Fusion Effect Monster",
+      "copias": 1,
+      "arquetipo": "Artmage",
+      "estado_actual": null
+     },
+     {
+      "id": "42410161",
+      "nombre": "Angelechy Shatranga",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Angelechy",
+      "estado_actual": null
+     },
+     {
+      "id": "22850702",
+      "nombre": "Chaos Angel",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Chaos",
+      "estado_actual": null
+     },
+     {
+      "id": "60465049",
+      "nombre": "Psychic End Punisher",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "31822037",
+      "nombre": "Purification Power Patron",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Power Patron",
+      "estado_actual": null
+     },
+     {
+      "id": "4063756",
+      "nombre": "Mediclius the Extraordinary Power Patron",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Power Patron",
+      "estado_actual": null
+     },
+     {
+      "id": "13117073",
+      "nombre": "Barricadeborg Blocker",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "65741786",
+      "nombre": "I:P Masquerena",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "29301450",
+      "nombre": "S:P Little Knight",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "9763474",
+      "nombre": "Haggard Lizardose",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     }
+    ]
+   },
+   "side": {
+    "declarado": 15,
+    "cartas": [
+     {
+      "id": "34267821",
+      "nombre": "Artifact Lancea",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Artifact",
+      "estado_actual": null
+     },
+     {
+      "id": "67750322",
+      "nombre": "Skull Meister",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "59494222",
+      "nombre": "Gravekeeper's Inscription",
+      "tipo": "Normal Spell",
+      "copias": 3,
+      "arquetipo": "Gravekeeper's",
+      "estado_actual": null
+     },
+     {
+      "id": "66236707",
+      "nombre": "Gordian Slicer",
+      "tipo": "Normal Spell",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "15800838",
+      "nombre": "Mind Crush",
+      "tipo": "Normal Trap",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     }
+    ]
+   },
+   "pais": "United States",
+   "arquetipo_pagina": "Toon",
+   "top8": true,
+   "afectadas": [
+    {
+     "nombre": "Droll & Lock Bird",
+     "seccion": "main",
+     "copias": 1,
+     "estado_api": "Limited",
+     "cambio_19_10": "Limited",
+     "coincide": true
+    },
+    {
+     "nombre": "Toon Bookmark",
+     "seccion": "main",
+     "copias": 1,
+     "estado_api": "Limited",
+     "cambio_19_10": "Limited",
+     "coincide": true
+    },
+    {
+     "nombre": "Toon Table of Contents",
+     "seccion": "main",
+     "copias": 1,
+     "estado_api": "Limited",
+     "cambio_19_10": "Limited",
+     "coincide": true
+    }
+   ]
+  },
+  {
+   "url": "https://ygoprodeck.com/deck/fiendsmith-ryzeal-toon-747408",
+   "deck": "Fiendsmith Ryzeal Toon",
+   "jugador": "Parth Penukonda",
+   "posicion": "Top 4",
+   "main": {
+    "declarado": 50,
+    "cartas": [
+     {
+      "id": "45536531",
+      "nombre": "Funny Dark Rabbit",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "72921536",
+      "nombre": "Animimicat",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "34314989",
+      "nombre": "Dark-Eyes Illusionist Faceless Mage",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "8915275",
+      "nombre": "Evil Box",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "34022970",
+      "nombre": "Ext Ryzeal",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Ryzeal",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "8633261",
+      "nombre": "Ice Ryzeal",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Ryzeal",
+      "estado_actual": "Semi-Limited"
+     },
+     {
+      "id": "35844557",
+      "nombre": "Sword Ryzeal",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Ryzeal",
+      "estado_actual": "Semi-Limited"
+     },
+     {
+      "id": "72238166",
+      "nombre": "Node Ryzeal",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Ryzeal",
+      "estado_actual": null
+     },
+     {
+      "id": "60764609",
+      "nombre": "Fiendsmith Engraver",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Fiendsmith",
+      "estado_actual": null
+     },
+     {
+      "id": "28803166",
+      "nombre": "Lacrima the Crimson Tears",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Fiendsmith",
+      "estado_actual": null
+     },
+     {
+      "id": "97651498",
+      "nombre": "Fabled Lurrie",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Fabled",
+      "estado_actual": null
+     },
+     {
+      "id": "42141493",
+      "nombre": "Mulcharmy Fuwalos",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Mulcharmy",
+      "estado_actual": null
+     },
+     {
+      "id": "27204311",
+      "nombre": "Nibiru, the Primal Being",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "14558128",
+      "nombre": "Ash Blossom & Joyous Spring",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": "Yo-kai Girl",
+      "estado_actual": null
+     },
+     {
+      "id": "59438930",
+      "nombre": "Ghost Ogre & Snow Rabbit",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "94145021",
+      "nombre": "Droll & Lock Bird",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "97268402",
+      "nombre": "Effect Veiler",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "7293697",
+      "nombre": "Perfect Toon World",
+      "tipo": "Field Spell",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "89997728",
+      "nombre": "Toon Table of Contents",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": "Toon",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "91500017",
+      "nombre": "Toon Bookmark",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": "Toon",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "85106525",
+      "nombre": "Bonfire",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "98567237",
+      "nombre": "Fiendsmith's Tract",
+      "tipo": "Normal Spell",
+      "copias": 2,
+      "arquetipo": "Fiendsmith",
+      "estado_actual": null
+     },
+     {
+      "id": "2295440",
+      "nombre": "One for One",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "73628505",
+      "nombre": "Terraforming",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "10045474",
+      "nombre": "Infinite Impermanence",
+      "tipo": "Normal Trap",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "14883228",
+      "nombre": "Typhoon",
+      "tipo": "Normal Trap",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "99989863",
+      "nombre": "Fiendsmith in Paradise",
+      "tipo": "Normal Trap",
+      "copias": 1,
+      "arquetipo": "Fiendsmith",
+      "estado_actual": null
+     },
+     {
+      "id": "53094821",
+      "nombre": "Toon Terror",
+      "tipo": "Counter Trap",
+      "copias": 1,
+      "arquetipo": "Toon",
+      "estado_actual": null
+     },
+     {
+      "id": "34298391",
+      "nombre": "Mind Scan",
+      "tipo": "Continuous Trap",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     }
+    ]
+   },
+   "extra": {
+    "declarado": 15,
+    "cartas": [
+     {
+      "id": "34909328",
+      "nombre": "Ryzeal Detonator",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "Ryzeal",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "7511613",
+      "nombre": "Ryzeal Duo Drive",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "Ryzeal",
+      "estado_actual": null
+     },
+     {
+      "id": "45852939",
+      "nombre": "Eclipse Twins",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "9940036",
+      "nombre": "Mereologic Aggregator",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "63746411",
+      "nombre": "Number 106: Giant Hand",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "35103106",
+      "nombre": "Evolzar Lars",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "Evol",
+      "estado_actual": null
+     },
+     {
+      "id": "46772449",
+      "nombre": "Evilswarm Exciton Knight",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "Lswarm",
+      "estado_actual": null
+     },
+     {
+      "id": "85692042",
+      "nombre": "Primathmech Alembertian",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "Mathmech",
+      "estado_actual": null
+     },
+     {
+      "id": "22850702",
+      "nombre": "Chaos Angel",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Chaos",
+      "estado_actual": null
+     },
+     {
+      "id": "93860227",
+      "nombre": "Necroquip Princess",
+      "tipo": "Fusion Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "46640168",
+      "nombre": "Fiendsmith's Lacrima",
+      "tipo": "Fusion Effect Monster",
+      "copias": 1,
+      "arquetipo": "Fiendsmith",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "82135803",
+      "nombre": "Fiendsmith's Desirae",
+      "tipo": "Fusion Effect Monster",
+      "copias": 1,
+      "arquetipo": "Fiendsmith",
+      "estado_actual": null
+     },
+     {
+      "id": "32991300",
+      "nombre": "Fiendsmith's Agnumday",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Fiendsmith",
+      "estado_actual": null
+     },
+     {
+      "id": "49867899",
+      "nombre": "Fiendsmith's Sequence",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Fiendsmith",
+      "estado_actual": null
+     },
+     {
+      "id": "2463794",
+      "nombre": "Fiendsmith's Requiem",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Fiendsmith",
+      "estado_actual": null
+     }
+    ]
+   },
+   "side": {
+    "declarado": 15,
+    "cartas": [
+     {
+      "id": "34267821",
+      "nombre": "Artifact Lancea",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Artifact",
+      "estado_actual": null
+     },
+     {
+      "id": "67750322",
+      "nombre": "Skull Meister",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "84192580",
+      "nombre": "Mulcharmy Purulia",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Mulcharmy",
+      "estado_actual": null
+     },
+     {
+      "id": "18144507",
+      "nombre": "Harpie's Feather Duster",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": "Harpie",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "2729965",
+      "nombre": "Hey, Space Trunade!",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": "Cyclone",
+      "estado_actual": null
+     },
+     {
+      "id": "35269904",
+      "nombre": "Triple Tactics Thrust",
+      "tipo": "Normal Spell",
+      "copias": 2,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "31849106",
+      "nombre": "Different Dimension Ground",
+      "tipo": "Normal Trap",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "15800838",
+      "nombre": "Mind Crush",
+      "tipo": "Normal Trap",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     }
+    ]
+   },
+   "pais": null,
+   "arquetipo_pagina": "Toon",
+   "top8": true,
+   "afectadas": [
+    {
+     "nombre": "Droll & Lock Bird",
+     "seccion": "main",
+     "copias": 1,
+     "estado_api": "Limited",
+     "cambio_19_10": "Limited",
+     "coincide": true
+    },
+    {
+     "nombre": "Toon Table of Contents",
+     "seccion": "main",
+     "copias": 1,
+     "estado_api": "Limited",
+     "cambio_19_10": "Limited",
+     "coincide": true
+    },
+    {
+     "nombre": "Toon Bookmark",
+     "seccion": "main",
+     "copias": 1,
+     "estado_api": "Limited",
+     "cambio_19_10": "Limited",
+     "coincide": true
+    }
+   ]
+  },
+  {
+   "url": "https://ygoprodeck.com/deck/dogmatika-regenesis-747394",
+   "deck": "Dogmatika Regenesis",
+   "jugador": "Alex Oakes",
+   "posicion": "Top 4",
+   "main": {
+    "declarado": 41,
+    "cartas": [
+     {
+      "id": "95718355",
+      "nombre": "Regenesis Archfiend",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Archfiend",
+      "estado_actual": null
+     },
+     {
+      "id": "59323650",
+      "nombre": "Regenesis Dragon",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Regenesis",
+      "estado_actual": null
+     },
+     {
+      "id": "96540807",
+      "nombre": "Regenesis Warrior",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Regenesis",
+      "estado_actual": null
+     },
+     {
+      "id": "22938501",
+      "nombre": "Regenesis Sage",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Regenesis",
+      "estado_actual": null
+     },
+     {
+      "id": "22812963",
+      "nombre": "Regenesis Lord",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Regenesis",
+      "estado_actual": null
+     },
+     {
+      "id": "73355772",
+      "nombre": "Dogmatika Fleurdelis, the Thunderbolt",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Dogmatika",
+      "estado_actual": null
+     },
+     {
+      "id": "60303688",
+      "nombre": "Dogmatika Ecclesia, the Virtuous",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Dogmatika",
+      "estado_actual": null
+     },
+     {
+      "id": "55273560",
+      "nombre": "Incredible Ecclesia, the Virtuous",
+      "tipo": "Tuner Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "73819701",
+      "nombre": "Fallen of the White Dragon",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "70088809",
+      "nombre": "Fydraulis Harmonia",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "42141493",
+      "nombre": "Mulcharmy Fuwalos",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Mulcharmy",
+      "estado_actual": null
+     },
+     {
+      "id": "14558128",
+      "nombre": "Ash Blossom & Joyous Spring",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": "Yo-kai Girl",
+      "estado_actual": null
+     },
+     {
+      "id": "94145021",
+      "nombre": "Droll & Lock Bird",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "33854624",
+      "nombre": "Bystial Magnamhut",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Bystial",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "31786838",
+      "nombre": "Regenesis",
+      "tipo": "Normal Spell",
+      "copias": 3,
+      "arquetipo": "Regenesis",
+      "estado_actual": null
+     },
+     {
+      "id": "67171933",
+      "nombre": "Regenesis Code",
+      "tipo": "Quick-Play Spell",
+      "copias": 3,
+      "arquetipo": "Regenesis",
+      "estado_actual": null
+     },
+     {
+      "id": "1984618",
+      "nombre": "Nadir Servant",
+      "tipo": "Normal Spell",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "30271097",
+      "nombre": "The Fallen & The Virtuous",
+      "tipo": "Quick-Play Spell",
+      "copias": 3,
+      "arquetipo": "Branded",
+      "estado_actual": null
+     },
+     {
+      "id": "82956214",
+      "nombre": "Dogmatika Punishment",
+      "tipo": "Normal Trap",
+      "copias": 1,
+      "arquetipo": "Dogmatika",
+      "estado_actual": null
+     },
+     {
+      "id": "27781371",
+      "nombre": "Regenesis Birth",
+      "tipo": "Continuous Trap",
+      "copias": 2,
+      "arquetipo": "Regenesis",
+      "estado_actual": null
+     }
+    ]
+   },
+   "extra": {
+    "declarado": 15,
+    "cartas": [
+     {
+      "id": "93125329",
+      "nombre": "Golden Cloud Beast - Malong",
+      "tipo": "Synchro Tuner Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "76636978",
+      "nombre": "Stardust Dragon - Victim Sanctuary",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Stardust",
+      "estado_actual": null
+     },
+     {
+      "id": "74892653",
+      "nombre": "Stardust Warrior",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Stardust",
+      "estado_actual": null
+     },
+     {
+      "id": "72444406",
+      "nombre": "Enigmaster Packbit",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "53971455",
+      "nombre": "Despian Luluwalilith",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Despia",
+      "estado_actual": null
+     },
+     {
+      "id": "74405783",
+      "nombre": "The Three Champions of Swordsoul",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Swordsoul",
+      "estado_actual": null
+     },
+     {
+      "id": "78397661",
+      "nombre": "Ecclesia and the Dark Dragon",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Ecclesia",
+      "estado_actual": null
+     },
+     {
+      "id": "76666602",
+      "nombre": "The Dragon that Devours the Dogma",
+      "tipo": "Fusion Effect Monster",
+      "copias": 1,
+      "arquetipo": "Albaz Dragon",
+      "estado_actual": null
+     },
+     {
+      "id": "3410461",
+      "nombre": "Alba-Lenatus the Abyss Dragon",
+      "tipo": "Fusion Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "41373230",
+      "nombre": "Titaniklad the Ash Dragon",
+      "tipo": "Fusion Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "80532587",
+      "nombre": "Elder Entity N'tss",
+      "tipo": "Fusion Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "11765832",
+      "nombre": "Garura, Wings of Resonant Life",
+      "tipo": "Fusion Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "93854893",
+      "nombre": "Dingirsu, the Orcust of the Evening Star",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "Orcust",
+      "estado_actual": null
+     },
+     {
+      "id": "90448279",
+      "nombre": "Divine Arsenal AA-ZEUS - Sky Thunder",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "93039339",
+      "nombre": "Super Starslayer TY-PHON - Sky Crisis",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     }
+    ]
+   },
+   "side": {
+    "declarado": 15,
+    "cartas": [
+     {
+      "id": "26084285",
+      "nombre": "Gravekeeper's Watcher",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Gravekeeper's",
+      "estado_actual": null
+     },
+     {
+      "id": "24203749",
+      "nombre": "The Great Gallant Bandit",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "84192580",
+      "nombre": "Mulcharmy Purulia",
+      "tipo": "Effect Monster",
+      "copias": 2,
+      "arquetipo": "Mulcharmy",
+      "estado_actual": null
+     },
+     {
+      "id": "59438930",
+      "nombre": "Ghost Ogre & Snow Rabbit",
+      "tipo": "Tuner Effect Monster",
+      "copias": 2,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "73642296",
+      "nombre": "Ghost Belle & Haunted Mansion",
+      "tipo": "Tuner Effect Monster",
+      "copias": 2,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "14883228",
+      "nombre": "Typhoon",
+      "tipo": "Normal Trap",
+      "copias": 2,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "85442146",
+      "nombre": "Dragon's Mind",
+      "tipo": "Counter Trap",
+      "copias": 2,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "41420027",
+      "nombre": "Solemn Judgment",
+      "tipo": "Counter Trap",
+      "copias": 1,
+      "arquetipo": "Solemn",
+      "estado_actual": "Limited"
+     }
+    ]
+   },
+   "pais": null,
+   "arquetipo_pagina": "Regenesis",
+   "top8": true,
+   "afectadas": [
+    {
+     "nombre": "Droll & Lock Bird",
+     "seccion": "main",
+     "copias": 1,
+     "estado_api": "Limited",
+     "cambio_19_10": "Limited",
+     "coincide": true
+    }
+   ]
+  },
+  {
+   "url": "https://ygoprodeck.com/deck/tri-brigade-toon-747410",
+   "deck": "Tri-Brigade Toon",
+   "jugador": "Michael Nix",
+   "posicion": "Top 8",
+   "main": {
+    "declarado": 43,
+    "cartas": [
+     {
+      "id": "45536531",
+      "nombre": "Funny Dark Rabbit",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "72921536",
+      "nombre": "Animimicat",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "8915275",
+      "nombre": "Evil Box",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "34314989",
+      "nombre": "Dark-Eyes Illusionist Faceless Mage",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "87209160",
+      "nombre": "Tri-Brigade Fraktall",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Tri-Brigade",
+      "estado_actual": null
+     },
+     {
+      "id": "14816857",
+      "nombre": "Tri-Brigade Nervall",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Tri-Brigade",
+      "estado_actual": null
+     },
+     {
+      "id": "19304410",
+      "nombre": "Tri-Brigade Springans Kitt",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Springans",
+      "estado_actual": null
+     },
+     {
+      "id": "56196385",
+      "nombre": "Tri-Brigade Kitt",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Tri-Brigade",
+      "estado_actual": null
+     },
+     {
+      "id": "42141493",
+      "nombre": "Mulcharmy Fuwalos",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Mulcharmy",
+      "estado_actual": null
+     },
+     {
+      "id": "14558128",
+      "nombre": "Ash Blossom & Joyous Spring",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": "Yo-kai Girl",
+      "estado_actual": null
+     },
+     {
+      "id": "59438930",
+      "nombre": "Ghost Ogre & Snow Rabbit",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "94145021",
+      "nombre": "Droll & Lock Bird",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "97268402",
+      "nombre": "Effect Veiler",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "7293697",
+      "nombre": "Perfect Toon World",
+      "tipo": "Field Spell",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "89997728",
+      "nombre": "Toon Table of Contents",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": "Toon",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "91500017",
+      "nombre": "Toon Bookmark",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": "Toon",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "51097887",
+      "nombre": "Tri-Brigade Airborne Assault",
+      "tipo": "Quick-Play Spell",
+      "copias": 1,
+      "arquetipo": "Tri-Brigade",
+      "estado_actual": null
+     },
+     {
+      "id": "32236916",
+      "nombre": "Rainbow Bridge Bifrost",
+      "tipo": "Normal Spell",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "57103969",
+      "nombre": "Fire Formation - Tenki",
+      "tipo": "Continuous Spell",
+      "copias": 3,
+      "arquetipo": "Fire Formation",
+      "estado_actual": null
+     },
+     {
+      "id": "73628505",
+      "nombre": "Terraforming",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "10045474",
+      "nombre": "Infinite Impermanence",
+      "tipo": "Normal Trap",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "53094821",
+      "nombre": "Toon Terror",
+      "tipo": "Counter Trap",
+      "copias": 1,
+      "arquetipo": "Toon",
+      "estado_actual": null
+     },
+     {
+      "id": "34298391",
+      "nombre": "Mind Scan",
+      "tipo": "Continuous Trap",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     }
+    ]
+   },
+   "extra": {
+    "declarado": 15,
+    "cartas": [
+     {
+      "id": "99726621",
+      "nombre": "Tri-Brigade Shuraig the Ominous Omen",
+      "tipo": "Link Effect Monster",
+      "copias": 2,
+      "arquetipo": "Tri-Brigade",
+      "estado_actual": null
+     },
+     {
+      "id": "10019086",
+      "nombre": "Tri-Brigade Arms Bucephalus II",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Tri-Brigade",
+      "estado_actual": null
+     },
+     {
+      "id": "33781156",
+      "nombre": "Tri-Brigade Arms Mouser",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Tri-Brigade",
+      "estado_actual": null
+     },
+     {
+      "id": "26847978",
+      "nombre": "Tri-Brigade Ferrijit the Barren Blossom",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Tri-Brigade",
+      "estado_actual": null
+     },
+     {
+      "id": "47163170",
+      "nombre": "Tri-Brigade Bearbrumm the Rampant Rampager",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Tri-Brigade",
+      "estado_actual": null
+     },
+     {
+      "id": "65711558",
+      "nombre": "Ancient Warriors Oath - Double Dragon Lords",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Ancient Warriors",
+      "estado_actual": null
+     },
+     {
+      "id": "23656668",
+      "nombre": "Gravity Controller",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "60303245",
+      "nombre": "Salamangreat Almiraj",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Salamangreat",
+      "estado_actual": null
+     },
+     {
+      "id": "30581601",
+      "nombre": "Yummy★Snatchy",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Yummy",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "15185344",
+      "nombre": "Crowned Siclavee",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "22850702",
+      "nombre": "Chaos Angel",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Chaos",
+      "estado_actual": null
+     },
+     {
+      "id": "30604579",
+      "nombre": "Thor, Lord of the Aesir",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Aesir",
+      "estado_actual": null
+     },
+     {
+      "id": "93483212",
+      "nombre": "Odin, Father of the Aesir",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Aesir",
+      "estado_actual": null
+     },
+     {
+      "id": "1769875",
+      "nombre": "Chimera the King of Phantom Beasts",
+      "tipo": "Fusion Effect Monster",
+      "copias": 1,
+      "arquetipo": "Chimera",
+      "estado_actual": null
+     }
+    ]
+   },
+   "side": {
+    "declarado": 15,
+    "cartas": [
+     {
+      "id": "49036338",
+      "nombre": "PSY-Frame Driver",
+      "tipo": "Normal Monster",
+      "copias": 1,
+      "arquetipo": "PSY-Frame",
+      "estado_actual": null
+     },
+     {
+      "id": "38814750",
+      "nombre": "PSY-Framegear Gamma",
+      "tipo": "Tuner Effect Monster",
+      "copias": 1,
+      "arquetipo": "PSY-Frame",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "74203495",
+      "nombre": "PSY-Framegear Delta",
+      "tipo": "Tuner Effect Monster",
+      "copias": 2,
+      "arquetipo": "PSY-Frame",
+      "estado_actual": null
+     },
+     {
+      "id": "67750322",
+      "nombre": "Skull Meister",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "84192580",
+      "nombre": "Mulcharmy Purulia",
+      "tipo": "Effect Monster",
+      "copias": 2,
+      "arquetipo": "Mulcharmy",
+      "estado_actual": null
+     },
+     {
+      "id": "2295440",
+      "nombre": "One for One",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "40366667",
+      "nombre": "Dominus Impulse",
+      "tipo": "Normal Trap",
+      "copias": 3,
+      "arquetipo": "Dominus",
+      "estado_actual": null
+     },
+     {
+      "id": "41420027",
+      "nombre": "Solemn Judgment",
+      "tipo": "Counter Trap",
+      "copias": 1,
+      "arquetipo": "Solemn",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "40975243",
+      "nombre": "Tri-Brigade Revolt",
+      "tipo": "Normal Trap",
+      "copias": 1,
+      "arquetipo": "Tri-Brigade",
+      "estado_actual": null
+     }
+    ]
+   },
+   "pais": "United States",
+   "arquetipo_pagina": "Toon",
+   "top8": true,
+   "afectadas": [
+    {
+     "nombre": "Droll & Lock Bird",
+     "seccion": "main",
+     "copias": 1,
+     "estado_api": "Limited",
+     "cambio_19_10": "Limited",
+     "coincide": true
+    },
+    {
+     "nombre": "Toon Table of Contents",
+     "seccion": "main",
+     "copias": 1,
+     "estado_api": "Limited",
+     "cambio_19_10": "Limited",
+     "coincide": true
+    },
+    {
+     "nombre": "Toon Bookmark",
+     "seccion": "main",
+     "copias": 1,
+     "estado_api": "Limited",
+     "cambio_19_10": "Limited",
+     "coincide": true
+    }
+   ]
+  },
+  {
+   "url": "https://ygoprodeck.com/deck/ars-magna-elfnote-747405",
+   "deck": "Ars Magna Elfnote",
+   "jugador": "Khalil Afaneh",
+   "posicion": "Top 8",
+   "main": {
+    "declarado": 40,
+    "cartas": [
+     {
+      "id": "13597785",
+      "nombre": "Elfnote Lucina",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Elfnote",
+      "estado_actual": null
+     },
+     {
+      "id": "56651978",
+      "nombre": "Elfnote Regina",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Elfnote",
+      "estado_actual": null
+     },
+     {
+      "id": "85976588",
+      "nombre": "Elfnote Fortuna",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Elfnote",
+      "estado_actual": null
+     },
+     {
+      "id": "12375297",
+      "nombre": "Elfnote Power Patron",
+      "tipo": "Tuner Effect Monster",
+      "copias": 2,
+      "arquetipo": "Elfnote",
+      "estado_actual": null
+     },
+     {
+      "id": "97556336",
+      "nombre": "Medius the Pure",
+      "tipo": "Effect Monster",
+      "copias": 2,
+      "arquetipo": "Medius",
+      "estado_actual": null
+     },
+     {
+      "id": "90875418",
+      "nombre": "Theorealized Medius",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Medius",
+      "estado_actual": null
+     },
+     {
+      "id": "36270527",
+      "nombre": "Ars Magna the Finite and the Infinite",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Ars Magna",
+      "estado_actual": null
+     },
+     {
+      "id": "99753860",
+      "nombre": "Ars Magna the Division and the Union",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Ars Magna",
+      "estado_actual": null
+     },
+     {
+      "id": "62368221",
+      "nombre": "Ars Magna the Corruption and the Purification",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Ars Magna",
+      "estado_actual": null
+     },
+     {
+      "id": "70488851",
+      "nombre": "Vidolium the Unstable Power Patron of Unity",
+      "tipo": "Pendulum Effect Monster",
+      "copias": 3,
+      "arquetipo": "Power Patron",
+      "estado_actual": null
+     },
+     {
+      "id": "14965712",
+      "nombre": "Kuriboh - Multiply!",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Kuriboh",
+      "estado_actual": null
+     },
+     {
+      "id": "42141493",
+      "nombre": "Mulcharmy Fuwalos",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Mulcharmy",
+      "estado_actual": null
+     },
+     {
+      "id": "14558128",
+      "nombre": "Ash Blossom & Joyous Spring",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": "Yo-kai Girl",
+      "estado_actual": null
+     },
+     {
+      "id": "59438930",
+      "nombre": "Ghost Ogre & Snow Rabbit",
+      "tipo": "Tuner Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "94145021",
+      "nombre": "Droll & Lock Bird",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "33854624",
+      "nombre": "Bystial Magnamhut",
+      "tipo": "Effect Monster",
+      "copias": 1,
+      "arquetipo": "Bystial",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "48739627",
+      "nombre": "Theorealize",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "37279096",
+      "nombre": "Ars Magna \"Citrinitas\"",
+      "tipo": "Continuous Spell",
+      "copias": 2,
+      "arquetipo": "Ars Magna",
+      "estado_actual": null
+     },
+     {
+      "id": "25661743",
+      "nombre": "Prohibited Power Patron Portal - Terminus",
+      "tipo": "Normal Spell",
+      "copias": 1,
+      "arquetipo": "Power Patron",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "10045474",
+      "nombre": "Infinite Impermanence",
+      "tipo": "Normal Trap",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "24092792",
+      "nombre": "Elfnotes: Rhapsodia of Madness",
+      "tipo": "Continuous Trap",
+      "copias": 1,
+      "arquetipo": "Elfnote",
+      "estado_actual": null
+     }
+    ]
+   },
+   "extra": {
+    "declarado": 15,
+    "cartas": [
+     {
+      "id": "5559570",
+      "nombre": "Elfnote June Pride",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Elfnote",
+      "estado_actual": null
+     },
+     {
+      "id": "42302563",
+      "nombre": "Elfnote Seraphim Strelitzia",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Elfnote",
+      "estado_actual": null
+     },
+     {
+      "id": "73580471",
+      "nombre": "Black Rose Dragon",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Rose Dragon",
+      "estado_actual": null
+     },
+     {
+      "id": "60465049",
+      "nombre": "Psychic End Punisher",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "87188910",
+      "nombre": "Ravenous Crocodragon Archethys",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "76636978",
+      "nombre": "Stardust Dragon - Victim Sanctuary",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Stardust",
+      "estado_actual": null
+     },
+     {
+      "id": "74892653",
+      "nombre": "Stardust Warrior",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Stardust",
+      "estado_actual": null
+     },
+     {
+      "id": "5914858",
+      "nombre": "Junora the Power Patron of Tuning",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "Power Patron",
+      "estado_actual": null
+     },
+     {
+      "id": "66122213",
+      "nombre": "Infernal Strike Fighter",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "90953320",
+      "nombre": "T.G. Hyper Librarian",
+      "tipo": "Synchro Effect Monster",
+      "copias": 1,
+      "arquetipo": "T.G.",
+      "estado_actual": "Limited"
+     },
+     {
+      "id": "8165596",
+      "nombre": "Number 90: Galaxy-Eyes Photon Lord",
+      "tipo": "Xyz Effect Monster",
+      "copias": 1,
+      "arquetipo": "Galaxy-Eyes",
+      "estado_actual": null
+     },
+     {
+      "id": "27184601",
+      "nombre": "Artmage Diactorus",
+      "tipo": "Fusion Effect Monster",
+      "copias": 1,
+      "arquetipo": "Artmage",
+      "estado_actual": null
+     },
+     {
+      "id": "31822037",
+      "nombre": "Purification Power Patron",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Power Patron",
+      "estado_actual": null
+     },
+     {
+      "id": "4063756",
+      "nombre": "Mediclius the Extraordinary Power Patron",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": "Power Patron",
+      "estado_actual": null
+     },
+     {
+      "id": "29301450",
+      "nombre": "S:P Little Knight",
+      "tipo": "Link Effect Monster",
+      "copias": 1,
+      "arquetipo": null,
+      "estado_actual": null
+     }
+    ]
+   },
+   "side": {
+    "declarado": 15,
+    "cartas": [
+     {
+      "id": "10266279",
+      "nombre": "Junoldo the Shadespirit Power Patron",
+      "tipo": "Pendulum Effect Monster",
+      "copias": 1,
+      "arquetipo": "Elfnote",
+      "estado_actual": null
+     },
+     {
+      "id": "56651978",
+      "nombre": "Elfnote Regina",
+      "tipo": "Effect Monster",
+      "copias": 2,
+      "arquetipo": "Elfnote",
+      "estado_actual": null
+     },
+     {
+      "id": "67750322",
+      "nombre": "Skull Meister",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "84192580",
+      "nombre": "Mulcharmy Purulia",
+      "tipo": "Effect Monster",
+      "copias": 3,
+      "arquetipo": "Mulcharmy",
+      "estado_actual": null
+     },
+     {
+      "id": "2729965",
+      "nombre": "Hey, Space Trunade!",
+      "tipo": "Normal Spell",
+      "copias": 2,
+      "arquetipo": "Cyclone",
+      "estado_actual": null
+     },
+     {
+      "id": "14883228",
+      "nombre": "Typhoon",
+      "tipo": "Normal Trap",
+      "copias": 3,
+      "arquetipo": null,
+      "estado_actual": null
+     },
+     {
+      "id": "90728287",
+      "nombre": "Ars Magna \"Philosophorum\"",
+      "tipo": "Normal Trap",
+      "copias": 1,
+      "arquetipo": "Ars Magna",
+      "estado_actual": null
+     }
+    ]
+   },
+   "pais": "United States",
+   "arquetipo_pagina": "Elfnote",
+   "top8": true,
+   "afectadas": [
+    {
+     "nombre": "Droll & Lock Bird",
+     "seccion": "main",
+     "copias": 1,
+     "estado_api": "Limited",
+     "cambio_19_10": "Limited",
+     "coincide": true
+    }
+   ]
+  }
+ ],
+ "jugadores": "200",
+ "fecha": "2026-11-29"
+}

@@ -118,7 +118,7 @@ def deck_slide(l, n, c):
 <div class='sign' style='right:40px;top:170px;color:{col};font-size:66px'>{'優勝' if l['posicion']=='Winner' else '決闘'}</div>
 <div class='top'><span class='handle'>{c['handle']}</span></div>
 <div class='pos' style='top:130px;color:{col}'>{lab}</div>
-<div class='who' style='top:310px'>{esc(l['jugador'])}<small>{PAIS.get(l['pais'], l['pais'] or '')} · lista {n} de 8</small></div>
+<div class='who' style='top:310px'>{esc(l['jugador'])}<small>{(PAIS.get(l['pais'], l['pais']) + ' · ') if l.get('pais') else ''}lista {n} de 8</small></div>
 <div class='deck' style='top:430px;font-size:{60 if len(l["deck"])>34 else 70}px'>{esc(l['deck'])}</div>
 <div class='stack' style='top:{650 if len(l['deck'])>34 else 590}px'>
 <div class='hud' data-l='LA LISTA'>
@@ -224,7 +224,7 @@ def deck_full(l, n, c, total=8):
 <div class='sign' style='right:40px;top:150px;color:{col};font-size:60px'>{'優勝' if l['posicion']=='Winner' else '決闘'}</div>
 <div class='top'><span class='handle'>{c['handle']}</span></div>
 <div class='pos2' style='color:{col}'>{lab}</div>
-<div class='who2' style='white-space:nowrap;font-size:{32 if len(l["jugador"]) > 24 else 38}px'>{esc(l['jugador'])} <span>· {PAIS.get(l['pais'], l['pais'] or '')} · lista {n}/{total}</span></div>
+<div class='who2' style='white-space:nowrap;font-size:{32 if len(l["jugador"]) > 24 else 38}px'>{esc(l['jugador'])} <span>{('· ' + PAIS.get(l['pais'], l['pais']) + ' ') if l.get('pais') else ''}· lista {n}/{total}</span></div>
 <div class='deck2'>{esc(l['deck'])}</div>
 <div class='list' style='top:{top_y}px;--h:{h}px;--fs:{fs}px;--cols:{cols}'>
 {seccion('main','MAIN')}{seccion('extra','EXTRA')}{seccion('side','SIDE')}{leyenda}</div>""")
@@ -309,7 +309,7 @@ def deck_fichas(l, n, c, total=8):
 <div class='sign' style='right:40px;top:150px;color:{col};font-size:60px'>{'優勝' if l['posicion']=='Winner' else '決闘'}</div>
 <div class='top'><span class='handle'>{c['handle']}</span></div>
 <div class='pos2' style='color:{col}'>{lab}</div>
-<div class='who2' style='white-space:nowrap;font-size:{32 if len(l["jugador"]) > 24 else 38}px'>{esc(l['jugador'])} <span>· {PAIS.get(l['pais'], l['pais'] or '')} · lista {n}/{total}</span></div>
+<div class='who2' style='white-space:nowrap;font-size:{32 if len(l["jugador"]) > 24 else 38}px'>{esc(l['jugador'])} <span>{('· ' + PAIS.get(l['pais'], l['pais']) + ' ') if l.get('pais') else ''}· lista {n}/{total}</span></div>
 <div class='deck2'>{esc(l['deck'])}</div>
 <div class='pnl' style='top:{top_y}px;--cols:{cols};--tw:{tw}px;--th:{th}px;--gx:12px;--gy:12px;--fs:{fs}px;--mono:{int(th*0.2)}px'>
 {html}{leyenda}</div>""")

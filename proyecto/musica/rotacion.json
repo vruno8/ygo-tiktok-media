@@ -1,8 +1,18 @@
 {
  "vuelta": 1,
- "usadas": [],
- "proxima": "p13",
- "historial": [],
+ "usadas": [
+  "p13"
+ ],
+ "proxima": null,
+ "historial": [
+  {
+   "fecha": "2026-12-03",
+   "post": "YCS Santiago 2026",
+   "pista": "p13",
+   "nombre": "mislaid - UNHOLY",
+   "vuelta": 1
+  }
+ ],
  "anterior": {
   "nota": "Música anterior (04, 06, 14) retirada por Bruno el 3/12/2026; reemplazada por el mix de phonk.",
   "historial": [

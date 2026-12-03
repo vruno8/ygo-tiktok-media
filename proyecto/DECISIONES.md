@@ -2,9 +2,10 @@
 
 > ESTADO al 1/12/2026: proyecto retomado a pedido de Bruno, en MIGRACIÓN de su cuenta laboral de Claude a su cuenta personal.
 > 3/12/2026: música nueva (mix de phonk, 40 canciones) y clave en el Drive personal. Sin avisos semanales agendados. Los borradores del 1/11 (TikTok 412900174 · YouTube 412900211) siguen como borradores.
-> 3/12/2026: especial YCS Santiago 2026 regenerado con pista p13 (UNHOLY, desde el inicio) y PROGRAMADO para vie 4/12 12:00, público.
->   TikTok id 451970666 (uuid 4090060949276345240) · YouTube id 451970674 (uuid -1297447733874242125).
->   Tras publicarse: `python3 elegir_pista.py --confirmar "YCS Santiago 2026"` y respaldar musica/rotacion.json.
+> 3/12/2026: especial YCS Santiago 2026 PUBLICADO 13:05 (Chile), público, pista p13 (UNHOLY, desde el inicio), rotación confirmada.
+>   TikTok https://www.tiktok.com/@vruno_/video/7715111104204082438 (uuid 4090060949276345240)
+>   YouTube https://www.youtube.com/shorts/iDCRoPKoXVA (uuid -1297447733874242125)
+>   Ojo: Shorts de 1–3 min con reclamo de Content ID quedan bloqueados en YouTube; revisar reclamos tras publicar.
 > Pendientes: inicio suave de canciones (desde el inicio vs. desde el ritmo fuerte; se enviaron ambas versiones el 3/12),
 >   borradores del 1/11, reagendar avisos semanales.
 

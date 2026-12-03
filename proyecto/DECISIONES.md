@@ -2,7 +2,11 @@
 
 > ESTADO al 1/12/2026: proyecto retomado a pedido de Bruno, en MIGRACIÓN de su cuenta laboral de Claude a su cuenta personal.
 > 3/12/2026: música nueva (mix de phonk, 40 canciones) y clave en el Drive personal. Sin avisos semanales agendados. Los borradores del 1/11 (TikTok 412900174 · YouTube 412900211) siguen como borradores.
-> Pendiente: publicar el especial YCS Santiago 2026 (video listo en 2026/especiales/ycs-santiago-2026/) cuando Metricool esté conectado.
+> 3/12/2026: especial YCS Santiago 2026 regenerado con pista p13 (UNHOLY, desde el inicio) y PROGRAMADO para vie 4/12 12:00, público.
+>   TikTok id 451970666 (uuid 4090060949276345240) · YouTube id 451970674 (uuid -1297447733874242125).
+>   Tras publicarse: `python3 elegir_pista.py --confirmar "YCS Santiago 2026"` y respaldar musica/rotacion.json.
+> Pendientes: inicio suave de canciones (desde el inicio vs. desde el ritmo fuerte; se enviaron ambas versiones el 3/12),
+>   borradores del 1/11, reagendar avisos semanales.
 
 ## Cuenta y publicación
 - Publicación vía Metricool (plan Free, límite 20 posts). Marca ID 7638648, TikTok @vruno_, zona horaria America/Santiago.
@@ -128,5 +132,5 @@
 - extraer_top.py: corregido error de posiciones (filas sin lista ahora actualizan la posición). En Houston y Santiago WCQ no afectó al top 8.
 - Torneos hasta Top 16: marcar `en_video` en el JSON; `reparto` en el config permite contar a todos los jugadores, con o sin lista.
 - Carta "???" de YGOPRODeck = carta no revelada por el jugador; se muestra como "Carta no revelada".
-- Especial YCS Santiago 2026 (28/11, 472 jugadores): 6 listas publicadas del top 16, video 90 s, pista 04. NO publicado aún.
-  Al publicarlo: avanzar rotación a 06.
+- Especial YCS Santiago 2026 (28/11, 472 jugadores): 6 listas publicadas del top 16, video 90 s.
+  Regenerado el 3/12 con p13 (rotación aleatoria nueva); datos re-verificados contra YGOPRODeck ese día, sin cambios.

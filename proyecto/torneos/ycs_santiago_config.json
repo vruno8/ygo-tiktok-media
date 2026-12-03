@@ -1,0 +1,15 @@
+{
+  "formato_lista": "completa",
+  "etiqueta": "TOP 16 · 28 NOV · 472 JUGADORES",
+  "titulo": "YCS Santiago 2026",
+  "dato_portada": "LAS LISTAS PUBLICADAS DEL TOP 16",
+  "bajada": "6 de los 16 publicaron su lista: las verás todas",
+  "jp_reparto": "EL TOP 16 EN NÚMEROS",
+  "titulo_reparto": "Elfnote y Toon: 10 de los 16",
+  "etiqueta_bars": "DECKS EN EL TOP 16",
+  "reparto": {"Elfnote": 6, "Toon": 4, "Angelechy": 2, "Radiant Typhoon": 1, "Sacred Beasts": 1, "Unchained": 1},
+  "etiqueta_reparto": "OJO",
+  "dato_reparto": "1 jugador del top 16 sin deck registrado. El finalista (Angelechy) no publicó su lista.",
+  "pregunta": "¿Con qué deck vas al próximo YCS?",
+  "fuentes": [["Resultados y listas", "YGOPRODeck · YCS Santiago, 28/11"], ["Estado de las cartas", "Lista vigente Konami TCG, vía YGOPRODeck"]]
+}

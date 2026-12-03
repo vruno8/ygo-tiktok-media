@@ -4,7 +4,7 @@ Uso: python3 render_torneo.py <torneo.json> <config.json> <carpeta_salida>
 - torneo.json: salida de extraer_top.py + cruzar_banlist.py
 - config.json: textos editoriales (título, bajada, pregunta, fuentes)
 """
-import sys, json, pathlib
+import sys, json, pathlib, re
 BASE = pathlib.Path(__file__).resolve().parent.parent
 _src = (BASE / "render2.py").read_text(encoding="utf-8")
 exec(_src.split("RUMOR = dict(")[0].split("SETS = {")[0].replace("pathlib.Path(__file__)", f"pathlib.Path(r'{BASE / 'render2.py'}')"))
@@ -14,8 +14,8 @@ STAPLES = {"Ash Blossom & Joyous Spring", "Ghost Ogre & Snow Rabbit", "Effect Ve
            "Nibiru, the Primal Being", "Infinite Impermanence", "Dominus Impulse", "Dominus Purge", "Dominus Spark",
            "Pot of Desires", "Foolish Burial Goods", "Droll & Lock Bird", "Called by the Grave", "Triple Tactics Talent",
            "Crossout Designator", "Maxx \"C\"", "Kuriboh - Multiply!"}
-POS = {"Winner": ("Campeón", "#C6FF3D"), "Runner-Up": ("Finalista", "#2EF2FF"), "Top 4": ("Top 4", "#FF3EA5"), "Top 8": ("Top 8", "#B79CFF")}
-PAIS = {"United States": "EE.UU.", "Canada": "Canadá", "United Kingdom": "Reino Unido", "Mexico": "México"}
+POS = {"Winner": ("Campeón", "#C6FF3D"), "Runner-Up": ("Finalista", "#2EF2FF"), "Top 4": ("Top 4", "#FF3EA5"), "Top 8": ("Top 8", "#B79CFF"), "Top 16": ("Top 16", "#FFB020")}
+PAIS = {"United States": "EE.UU.", "Canada": "Canadá", "United Kingdom": "Reino Unido", "Mexico": "México", "Argentina": "Argentina", "Brazil": "Brasil", "Peru": "Perú", "Chile": "Chile"}
 
 T_CSS = C_CSS + """
 .pos{position:absolute;left:66px;z-index:10;font:700 150px/1 'Chakra Petch';letter-spacing:2px;text-shadow:0 0 18px currentColor,0 0 46px currentColor,-5px 0 0 rgba(255,62,165,.6)}
@@ -44,6 +44,7 @@ T_CSS = C_CSS + """
 .bar+.bar{border-top:1px solid rgba(46,242,255,.25)}
 .bar .n{font:700 72px/1 'Chakra Petch';width:70px;text-align:center}
 .bar .t{flex:1}
+.hud.cmp .bar{padding:11px 0;font-size:38px}.hud.cmp .bar .n{font-size:54px}.hud.cmp .blocks i{width:32px;height:32px}
 .blocks{display:flex;gap:8px}.blocks i{width:46px;height:46px;display:block;box-shadow:0 0 12px currentColor}
 """
 
@@ -66,10 +67,11 @@ def cover(t, c):
 <div class='swipe' style='top:1360px'>Sigue mirando ▸▸</div>""")
 
 def reparto(t, c):
-    top = [l for l in t["listas"] if l["top8"]]
-    cnt = {}
-    for l in top: cnt[l["arquetipo_pagina"]] = cnt.get(l["arquetipo_pagina"], 0) + 1
-    cols = ["#FF3EA5", "#2EF2FF", "#C6FF3D", "#B79CFF", "#FFB020"]
+    top = [l for l in t["listas"] if l.get("en_video", l.get("top8"))]
+    cnt = c.get("reparto") or {}
+    if not cnt:
+        for l in top: cnt[l["arquetipo_pagina"]] = cnt.get(l["arquetipo_pagina"], 0) + 1
+    cols = ["#FF3EA5", "#2EF2FF", "#C6FF3D", "#B79CFF", "#FFB020", "#7FA8D8", "#E9E9E9", "#FF8B53"]
     bars = "".join(f"<div class='bar'><span class='n' style='color:{cols[i]}'>{n}</span><span class='t'>{esc(a)}</span>"
                    f"<span class='blocks' style='color:{cols[i]}'>{''.join('<i style=\"background:currentColor\"></i>' for _ in range(n))}</span></div>"
                    for i, (a, n) in enumerate(sorted(cnt.items(), key=lambda x: -x[1])))
@@ -77,10 +79,10 @@ def reparto(t, c):
     return page(T_CSS, f"""{skyline()}
 <div class='sign' style='right:40px;top:170px;color:#2EF2FF;font-size:66px'>分布</div>
 <div class='top'><span class='handle'>{c['handle']}</span></div>
-<div class='jp' style='top:170px'>EL TOP 8 EN NÚMEROS</div>
+<div class='jp' style='top:170px'>{esc(c.get('jp_reparto', 'EL TOP 8 EN NÚMEROS'))}</div>
 <div class='hl' style='top:240px;right:200px;font-size:96px'>{esc(c.get('titulo_reparto', 'Solo 3 decks en el top 8'))}</div>
 <div class='stack' style='top:620px'>
-<div class='hud' data-l='DECKS EN EL TOP 8'>{bars}</div>
+<div class='hud{" cmp" if len(cnt) > 4 else ""}' data-l='{esc(c.get("etiqueta_bars", "DECKS EN EL TOP 8"))}'>{bars}</div>
 <div class='hud loss' data-l='{esc(c.get("etiqueta_reparto", "DESPUÉS DEL 19/10"))}'><div class='mix' style='font:600 40px/1.2 Chakra Petch;color:#fff;padding:14px 0'>{esc(c['dato_reparto'])}</div></div>
 </div>""")
 
@@ -210,7 +212,7 @@ def deck_full(l, n, c, total=8):
             fsx = f" style='font-size:{min(fs, 20 if cols == 3 else 17) - ((3 if cols == 4 else 2) if len(x['nombre']) > 44 else 0)}px'" if len(x["nombre"]) > lim_len else ""
             wide = " style='grid-column:span 2'" if ancho(x) == 2 else ""
             tiles += (f"<div class='c{cls}'{wide}><span class='fr' style='background:{fr}'></span><span class='q'>{x['copias']}</span>"
-                      f"<span class='n'{fsx}><span>{esc(x['nombre'])}</span></span>{tag}</div>")
+                      f"<span class='n'{fsx}><span>{esc('Carta no revelada' if x['nombre'] == '???' else x['nombre'])}</span></span>{tag}</div>")
         return f"<div class='sec'><b>{tot}</b>{nombre}<span class='ty'>{ty}</span></div><div class='grid'>{tiles}</div>"
     todas = [x for k in ("main", "extra", "side") for x in l[k]["cartas"]]
     cuenta = {e: sum(1 for x in todas if estado(x) == e) for e in MARCA}
@@ -227,6 +229,91 @@ def deck_full(l, n, c, total=8):
 <div class='list' style='top:{top_y}px;--h:{h}px;--fs:{fs}px;--cols:{cols}'>
 {seccion('main','MAIN')}{seccion('extra','EXTRA')}{seccion('side','SIDE')}{leyenda}</div>""")
 
+
+# ---------- Formato "fichas": grilla tipo editor de mazos (sin arte oficial) ----------
+FICHA_CSS = FULL_CSS + """
+.pnl{position:absolute;left:30px;right:30px;z-index:10;background:rgba(5,7,26,.9);border:2px solid #2EF2FF;padding:8px 14px 12px;
+ box-shadow:0 0 26px rgba(46,242,255,.35)}
+.sh{display:flex;align-items:center;gap:12px;font:700 26px 'Chakra Petch';color:#fff;margin:6px 0 8px;letter-spacing:.5px}
+.sh .tt{background:#2EF2FF;color:#05071A;padding:0 12px;font-size:24px}
+.sh .ct{margin-left:auto;display:flex;gap:5px}
+.sh .ct i{font:700 22px 'Chakra Petch';font-style:normal;color:#05071A;padding:0 9px;min-width:40px;text-align:center}
+.fg{display:grid;grid-template-columns:repeat(var(--cols),var(--tw));gap:var(--gy) var(--gx);justify-content:start;padding:0 8px 6px 0}
+.fi{position:relative;width:var(--tw);height:var(--th);background:#0B1036;border:2px solid var(--fc);display:flex;flex-direction:column}
+.fi.s2{box-shadow:4px 4px 0 -1px #0B1036,4px 4px 0 1px var(--fc)}
+.fi.s3{box-shadow:4px 4px 0 -1px #0B1036,4px 4px 0 1px var(--fc),8px 8px 0 -1px #0B1036,8px 8px 0 1px var(--fc)}
+.fa{height:42%;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;
+ background:radial-gradient(120% 90% at 50% 110%,var(--fc) 0%,transparent 70%),#070A24}
+.fa:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 1px,transparent 1px 7px),
+ repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 7px)}
+.fa b{position:relative;font:700 var(--mono)/1 'Chakra Petch';color:#fff;letter-spacing:1px;text-shadow:0 0 8px var(--fc),0 0 18px var(--fc)}
+.fn{flex:1;padding:4px 5px 3px;font:600 var(--fs)/1.06 'Plex Cond';color:#EAF6FF;overflow:hidden;display:flex;align-items:flex-start;
+ border-top:1px solid var(--fc)}
+.fn span{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:normal}
+.fq{position:absolute;left:-2px;top:-2px;font:700 22px/1 'Chakra Petch';color:#05071A;background:#fff;padding:3px 6px 2px}
+.fe{position:absolute;right:4px;top:calc(42% - 30px);font:24px/1 'Noto Color Emoji';filter:drop-shadow(0 0 4px var(--g)) drop-shadow(0 0 9px var(--g))}
+.fi.ban{border-color:#FF3EA5}.fi.lim{border-color:#FFB020}.fi.semi{border-color:#C6FF3D}
+"""
+STOP = {"the", "of", "and", "a", "to", "de", "la", "el"}
+def monograma(nombre):
+    if nombre == "???": return "?"
+    ws = [w for w in re.split(r"[\s\-:,!\"'&]+", nombre) if w and w.lower() not in STOP]
+    return (ws[0][0] + (ws[1][0] if len(ws) > 1 else ws[0][1:2])).upper() if ws else "?"
+
+def deck_fichas(l, n, c, total=8):
+    lab, col = POS[l["posicion"]]
+    af = {a["nombre"]: a["cambio_19_10"] for a in l["afectadas"]}
+    estado = lambda x: x.get("estado_actual") if "estado_actual" in x else af.get(x["nombre"])
+    sub = lambda t: next((i for i, s_ in enumerate(EXTRA_ORDEN) if s_ in t), 9)
+    secs = []
+    for k, nom in (("main", "MAIN DECK"), ("extra", "EXTRA DECK"), ("side", "SIDE DECK")):
+        cs = sorted(l[k]["cartas"], key=lambda x: (grupo(x["tipo"]), sub(x["tipo"]) if k == "extra" else 0, -x["copias"], x["nombre"]))
+        secs.append((k, nom, cs))
+    top_y = 352 if len(l["deck"]) <= 34 else 396
+    alto = 1548 - top_y - 22 - 3 * 46 - 40          # espacio para filas de fichas
+    best = None
+    for cols in range(6, 11):                      # elegir columnas que maximicen el alto de ficha
+        filas = sum(-(-len(cs) // cols) for _, _, cs in secs)
+        th = min(int(alto / filas) - 12, 240)
+        tw = int(th * 0.72)
+        if cols * tw + (cols - 1) * 12 + 8 > 1020 - 28:
+            tw = int((1020 - 28 - 8 - (cols - 1) * 12) / cols); th = min(th, int(tw / 0.72))
+        if not best or th > best[1]: best = (cols, th, tw)
+    cols, th, tw = best
+    fs = 17 if tw >= 120 else 15 if tw >= 104 else 14
+    html = ""
+    for k, nom, cs in secs:
+        tot = sum(x["copias"] for x in cs)
+        cnt = [sum(x["copias"] for x in cs if grupo(x["tipo"]) == g) for g in (0, 1, 2)]
+        ct = "".join(f"<i style='background:{bg}'>{v}</i>" for v, bg in zip(cnt, ("#FF8B53", "#1D9E74", "#BC5A84")) if v) if k != "extra" else ""
+        tiles = ""
+        for x in cs:
+            fc = frame(x["tipo"]); fc = "#FF8B53" if "gradient" in fc else fc
+            st = estado(x); cls = f" {MARCA[st][0]}" if st else ""
+            stack = " s3" if x["copias"] >= 3 else " s2" if x["copias"] == 2 else ""
+            nombre = "Carta no revelada" if x["nombre"] == "???" else x["nombre"]
+            largo = max(len(w) for w in nombre.split())
+            red = 3 if largo >= 11 else 2 if len(nombre) > 30 else 0   # palabras largas no se cortan: se achica la letra
+            fsx = f" style='font-size:{fs - red}px'" if red else ""
+            emo = f"<span class='fe' style='--g:{MARCA[st][2]}'>{MARCA[st][1]}</span>" if st else ""
+            tiles += (f"<div class='fi{cls}{stack}' style='--fc:{fc}'><div class='fa'><b>{esc(monograma(x['nombre']))}</b></div>"
+                      f"<div class='fn'{fsx}><span>{esc(nombre)}</span></div><span class='fq'>×{x['copias']}</span>{emo}</div>")
+        html += f"<div class='sh'><span class='tt'>{nom}</span>{tot}<span class='ct'>{ct}</span></div><div class='fg'>{tiles}</div>"
+    todas = [x for k in ("main", "extra", "side") for x in l[k]["cartas"]]
+    cuenta = {e: sum(1 for x in todas if estado(x) == e) for e in MARCA}
+    leyenda = ("<div class='leg'>" + "".join(
+        f"<span><span class='e' style='--g:{MARCA[e][2]}'>{MARCA[e][1]}</span>{t} ({cuenta[e]})</span>"
+        for e, t in (("Forbidden", "Prohibida"), ("Limited", "Limitada"), ("Semi-Limited", "Semilimitada")))
+        + "<span>· lista vigente · ×N = copias</span></div>")
+    return page(FICHA_CSS, f"""{skyline()}
+<div class='sign' style='right:40px;top:150px;color:{col};font-size:60px'>{'優勝' if l['posicion']=='Winner' else '決闘'}</div>
+<div class='top'><span class='handle'>{c['handle']}</span></div>
+<div class='pos2' style='color:{col}'>{lab}</div>
+<div class='who2' style='white-space:nowrap;font-size:{32 if len(l["jugador"]) > 24 else 38}px'>{esc(l['jugador'])} <span>· {PAIS.get(l['pais'], l['pais'] or '')} · lista {n}/{total}</span></div>
+<div class='deck2'>{esc(l['deck'])}</div>
+<div class='pnl' style='top:{top_y}px;--cols:{cols};--tw:{tw}px;--th:{th}px;--gx:12px;--gy:12px;--fs:{fs}px;--mono:{int(th*0.2)}px'>
+{html}{leyenda}</div>""")
+
 def cierre(t, c):
     rows = "".join(f"<div class='row' style='grid-template-columns:1fr'><div class='v' style='font-size:42px'>{esc(a)}</div><div class='k'>{esc(b)}</div></div>" for a, b in c["fuentes"])
     return page(T_CSS, f"""{skyline()}
@@ -240,8 +327,10 @@ def cierre(t, c):
 
 def main(tj, cj, out):
     t = json.load(open(tj, encoding="utf-8")); c = json.load(open(cj, encoding="utf-8")); c.setdefault("handle", "@vruno_")
-    top = [l for l in t["listas"] if l["top8"]]
-    slide = (lambda l, i: deck_full(l, i, c, len(top))) if c.get("formato_lista", "completa") == "completa" else (lambda l, i: deck_slide(l, i, c))
+    top = [l for l in t["listas"] if l.get("en_video", l.get("top8"))]
+    fmt = c.get("formato_lista", "completa")
+    slide = ((lambda l, i: deck_fichas(l, i, c, len(top))) if fmt == "fichas" else
+             (lambda l, i: deck_full(l, i, c, len(top))) if fmt == "completa" else (lambda l, i: deck_slide(l, i, c)))
     pages = [cover(t, c), reparto(t, c)] + [slide(l, i) for i, l in enumerate(top, 1)] + [cierre(t, c)]
     out = pathlib.Path(out); out.mkdir(parents=True, exist_ok=True); tmp = out / "_html"; tmp.mkdir(exist_ok=True)
     files = []

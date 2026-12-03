@@ -36,7 +36,7 @@ def api(ids):
 
 def main(path):
     d = json.load(open(path, encoding="utf-8"))
-    top = [l for l in d["listas"] if l.get("top8")]
+    top = [l for l in d["listas"] if l.get("en_video", l.get("top8"))]
     ids = {c["id"] for l in top for k in ("main", "extra", "side") for c in l[k]["cartas"]}
     info = api(ids)
     faltan = ids - set(info)

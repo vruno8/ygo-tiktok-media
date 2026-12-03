@@ -1,8 +1,16 @@
 {
-  "orden": ["04", "06"],
-  "excluidas": {"14": "Interlude: excluida por Bruno el 26/10/2026 (el bucle es muy notorio y pierde ritmo)"},
-  "proxima": "04",
+ "vuelta": 1,
+ "usadas": [],
+ "proxima": "p13",
+ "historial": [],
+ "anterior": {
+  "nota": "Música anterior (04, 06, 14) retirada por Bruno el 3/12/2026; reemplazada por el mix de phonk.",
   "historial": [
-    {"fecha": "2026-10-26", "post": "Especial YCS Houston 2026 (TikTok + YouTube)", "pista": "06"}
+   {
+    "fecha": "2026-10-26",
+    "post": "Especial YCS Houston 2026 (TikTok + YouTube)",
+    "pista": "06"
+   }
   ]
+ }
 }

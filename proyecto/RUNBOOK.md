@@ -21,17 +21,17 @@ Antes de empezar: leer `DECISIONES.md`.
 - [ ] `python3 render_semana.py semanas/AAAA-MM-DD.json ../ygo-tiktok-media/AAAA/semana-AAAA-MM-DD video`
 - [ ] Abrir `_html/vista_general.png` y revisar: sin textos superpuestos, nada en el tercio inferior, títulos completos.
 - [ ] No subir la carpeta `_html` a GitHub.
-- [ ] Pista de la semana: leer `musica/rotacion.json` → campo `proxima`.
+- [ ] Pista de la semana: `python3 elegir_pista.py <n_laminas>` (al azar, sin repetir; queda reservada).
 - [ ] `python3 make_video.py ../ygo-tiktok-media/AAAA/semana-AAAA-MM-DD <pista> ../ygo-tiktok-media/AAAA/semana-AAAA-MM-DD/video.mp4`
 - [ ] Revisar: duración = 10 s × láminas, sin silencios (silencedetect -40 dB), fotogramas en 5 s y en la última lámina.
-- [ ] Tras publicar: agregar la semana al `historial` y avanzar `proxima` al siguiente del `orden`.
+- [ ] Tras publicar: `python3 elegir_pista.py --confirmar "<nombre del post>"`.
 - [ ] Si `musica/` no existe (contenedor reciclado), recuperar:
       1. Clonar `vruno8/ygo-tiktok-media` si no está (`/home/claude/ygo-tiktok-media`).
-      2. Leer la clave desde Google Drive: archivo id `1shI9GEBeAKFw_FVpgvNVJf2z00KNg-_g`
+      2. Leer la clave desde el Google Drive personal de Bruno: archivo id `1Fxixc9lxrV6nZ2owTlzXtq1tKLmHiE7B`
          ("ygo-tiktok · clave de música (privado).txt") con read_file_content.
       3. Guardarla en un archivo temporal (umask 077) y correr
          `bash ygo-tiktok-media/musica/recuperar.sh <archivo_clave> /home/claude/ygo-tiktok/musica`.
-      4. Debe imprimir OK para las 3 pistas. Borrar el archivo temporal de la clave.
+      4. Debe imprimir OK para las 40 pistas. Borrar el archivo temporal de la clave.
       5. Si falla: pedir a Bruno que adjunte de nuevo los MP3.
 - [ ] Si falta todo el proyecto local: copiar `ygo-tiktok-media/proyecto/` a `/home/claude/ygo-tiktok/` y correr `npm install`.
 
@@ -66,7 +66,7 @@ Antes de empezar: leer `DECISIONES.md`.
 3. `python3 torneos/cruzar_banlist.py torneos/<slug>.json` → si hay banlist nuevo, actualizar CAMBIOS en el script.
 4. Escribir `torneos/<slug>_config.json` (título, bajada, dato de reparto, pregunta, fuentes). Todo dato del reparto debe salir del JSON.
 5. `python3 torneos/render_torneo.py torneos/<slug>.json torneos/<slug>_config.json <carpeta>` → revisar vista general y borde inferior ≤ 1520 px.
-6. `python3 make_video.py <carpeta> <pista> <carpeta>/video.mp4` (pista: la próxima de la rotación).
+6. `python3 elegir_pista.py <n_laminas>` y `python3 make_video.py <carpeta> <pista> <carpeta>/video.mp4`.
 7. Mismo flujo de borrador + "sí" de Bruno, con la línea del contador del límite Metricool (suma 2: TikTok + YouTube).
 
 ## Caption (estilo 4, cercano)

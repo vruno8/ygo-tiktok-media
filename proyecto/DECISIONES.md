@@ -1,7 +1,8 @@
 # Proyecto YGO TikTok — registro de decisiones
 
-> ⏸ PROYECTO EN PAUSA desde el 1/11/2026 21:07 (pedido de Bruno). No investigar, generar ni publicar nada
-> hasta que Bruno lo reactive explícitamente. Avisos agendados eliminados. Borradores del 1/11 siguen como borradores.
+> ESTADO al 1/12/2026: proyecto retomado a pedido de Bruno, en MIGRACIÓN de su cuenta laboral de Claude a su cuenta personal.
+> 3/12/2026: música nueva (mix de phonk, 40 canciones) y clave en el Drive personal. Sin avisos semanales agendados. Los borradores del 1/11 (TikTok 412900174 · YouTube 412900211) siguen como borradores.
+> Pendiente: publicar el especial YCS Santiago 2026 (video listo en 2026/especiales/ycs-santiago-2026/) cuando Metricool esté conectado.
 
 ## Cuenta y publicación
 - Publicación vía Metricool (plan Free, límite 20 posts). Marca ID 7638648, TikTok @vruno_, zona horaria America/Santiago.
@@ -38,9 +39,7 @@
 ## Formato video para ambas redes (instrucción de Bruno, 25/10/2026 23:18)
 - TikTok y YouTube reciben el MISMO video vertical 1080×1920 (reemplaza el carrusel de TikTok).
 - 10 s por lámina, fundido 0,5 s. Portada dice "Sigue mirando ▸▸". 6 láminas = 60 s.
-- Música en rotación: 04 Passionate Duelist → 06 Carefree After School (estado en musica/rotacion.json).
-  14 Interlude EXCLUIDA por Bruno el 26/10/2026: el bucle es muy notorio y pierde ritmo. Próxima: 04.
-  Copyright: Bruno declara tenerlo resuelto.
+- Música (desde 3/12/2026): ver sección "Música: mix de phonk". La música anterior (04, 06, 14) quedó RETIRADA.
 - Audio: se recorta el silencio inicial (~1,1 s), nivelado a -14 LUFS, fundido de salida 2,5 s.
 - Interlude (23 s, 3 frases con pausas): se unen las frases sin pausas y se repite en bucle con transición de 1 s.
 - Herramientas: render_semana.py (modo video) + make_video.py.
@@ -71,11 +70,22 @@
 - En cada entrega (semanal o especial) informar: "Límite Metricool (<mes>): X de 20 · quedan N".
 - Base esperada: 2 por semana → 8 a 10 al mes; espacio para 5 especiales en un mes de 5 domingos.
 
-## Almacenamiento de la música (resuelto 26/10/2026)
-- MP3 cifrados con AES-256 en el repo público: `ygo-tiktok-media/musica/*.mp3.enc` (no se pueden escuchar sin clave).
-- Clave en Google Drive de Bruno (cuenta bruno@digitalgrowth.cl), archivo privado sin compartir,
-  id 1shI9GEBeAKFw_FVpgvNVJf2z00KNg-_g. Recuperación: `musica/recuperar.sh` (verifica huellas SHA-256).
-- Probado: clon limpio + clave leída desde Drive → 3 pistas idénticas a las originales.
+## Música: mix de phonk (acordado 3/12/2026)
+- Bruno entregó un mix "Phonk No Copyright / Royalty Free" (YouTube 6g-Ot_kwutA, 4 h 19 min). El mix se repite desde 01:26:21:
+  solo se usa 00:00–01:26:21 (verificado: correlación 0,98 con el inicio).
+- Cortado en 40 canciones según la tracklist de Bruno; cada corte cae en un silencio real (desvío < 1 s).
+  Catálogo: musica/catalogo.json (id p01–p40, artista, título, segmentos de música, duración, intro suave).
+- Rotación ALEATORIA sin repetir: `python3 elegir_pista.py <n_laminas>` reserva una al azar entre las no usadas de la vuelta;
+  `--confirmar "<post>"` tras publicar. Al usar las 40 empieza otra vuelta (sin repetir la última). Solo elige
+  canciones que duran al menos lo que el video (no bucle). Estado en musica/rotacion.json.
+- Volumen, fundidos y nivelado: sin cambios (50 %, entrada 1,5 s, salida 2,5 s).
+- Copyright: Bruno declara que el mix es libre de derechos.
+
+## Almacenamiento de la música
+- MP3 cifrados con AES-256 en el repo público: `ygo-tiktok-media/musica/p*.mp3.enc` (no se pueden escuchar sin clave).
+- Clave en el Google Drive personal de Bruno (bruno.henriquezua@gmail.com), archivo privado sin compartir
+  "ygo-tiktok · clave de música (privado).txt", id 1Fxixc9lxrV6nZ2owTlzXtq1tKLmHiE7B (creado 3/12/2026).
+  Recuperación: `musica/recuperar.sh` (verifica huellas SHA-256). Probado: 40 de 40 OK.
 
 ## Contenido
 - Cobertura: juego de cartas Yu-Gi-Oh! (TCG, OCG, Master Duel, Duel Links). Anime solo si afecta al juego de cartas.
@@ -109,3 +119,14 @@
   Próximo aviso: dom 8/11 10:00 (trig_01TFDJyFdApcNksZPt5vuFob).
 - Corrección detectada: el piloto (privado) del 19–25 oct decía "Immortal Phoenix sin fecha TCG"; la fecha TCG
   ya estaba anunciada (28/1/2027 Europa, 29/1 América según ICv2 del 22/9).
+
+## Cambios del 1/12/2026
+- Herramienta de publicación: se evaluó Composio y se descarta. Exige app propia de TikTok sin auditar (solo SELF_ONLY).
+  Se sigue con Metricool (menor fricción, ya probado público en TikTok y YouTube).
+- Arte oficial de cartas: Bruno lo pidió de nuevo; Claude no lo usa en contenido publicado. Se probó un formato "fichas"
+  (grilla tipo editor de mazos, sin arte); queda disponible con "formato_lista": "fichas", pero el estándar sigue siendo "completa".
+- extraer_top.py: corregido error de posiciones (filas sin lista ahora actualizan la posición). En Houston y Santiago WCQ no afectó al top 8.
+- Torneos hasta Top 16: marcar `en_video` en el JSON; `reparto` en el config permite contar a todos los jugadores, con o sin lista.
+- Carta "???" de YGOPRODeck = carta no revelada por el jugador; se muestra como "Carta no revelada".
+- Especial YCS Santiago 2026 (28/11, 472 jugadores): 6 listas publicadas del top 16, video 90 s, pista 04. NO publicado aún.
+  Al publicarlo: avanzar rotación a 06.

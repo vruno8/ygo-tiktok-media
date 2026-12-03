@@ -42,16 +42,18 @@ def main(url, salida):
         data["listas"].append(dict(url=u, **meta, **secciones(dh)))
         time.sleep(0.6)
     # posición, jugador y país desde la tabla de resultados del torneo
-    rows = re.findall(r'<a class="tournament_table_row[^"]*"[^>]*href="(/deck/[^"]+)"[^>]*>(.*?)</a>', h, re.S)
     by = {l["url"].replace("https://ygoprodeck.com", ""): l for l in data["listas"]}
     ultimo = None
-    for href, body in rows:
-        l = by.get(href)
+    rows = re.findall(r'<a class="tournament_table_row[^"]*"([^>]*)>(.*?)</a>', h, re.S)
+    for attrs, body in rows:
+        pos = re.search(r"<b>([^<]+)</b>", body)
+        if pos: ultimo = pos.group(1).strip()   # actualizar ANTES de saltar filas sin lista
+        m_href = re.search(r'href="(/deck/[^"]+)"', attrs)
+        l = by.get(m_href.group(1)) if m_href else None
         if not l: continue
-        pos = re.search(r"<b>([^<]+)</b>", body); pais = re.search(r'country-flag" title="([^"]+)"', body)
+        pais = re.search(r'country-flag" title="([^"]+)"', body)
         nom = re.search(r'player-name">([^<]+)<', body)
         arq = re.findall(r'badge-ygoprodeck">(?:<img[^>]*>)?([^<]+)<', body)
-        if pos: ultimo = pos.group(1).strip()
         l.update(posicion=ultimo, pais=pais.group(1) if pais else None,
                  jugador=html.unescape(nom.group(1)).strip() if nom else None,
                  arquetipo_pagina=html.unescape(arq[0]).strip() if arq else l.get("deck"),

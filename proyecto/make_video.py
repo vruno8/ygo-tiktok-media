@@ -1,11 +1,11 @@
 """Arma el video semanal (TikTok + YouTube Short) desde las láminas JPG y una pista de la rotación.
 
 Uso:  python3 make_video.py <carpeta_laminas> <id_pista> <salida.mp4>
-      id_pista: 04 | 06 | 14   (ver PISTAS y musica/rotacion.json)
+      id_pista: p01 … p40 (ver musica/catalogo.json). Para elegirla: python3 elegir_pista.py <n_laminas>
 
 - Cada lámina queda 10 s en pantalla, con fundido de 0,5 s entre láminas.
 - La música se nivela (-14 LUFS), entra con fundido corto y sale con fundido de 2,5 s.
-- Pistas más cortas que el video se repiten en bucle con transición suave, sin sus silencios internos.
+- Pistas más cortas que el video se repiten en bucle con transición suave (elegir_pista.py evita elegirlas).
 """
 import sys, subprocess, pathlib, tempfile, json, random
 
@@ -17,14 +17,11 @@ LOOP_XF = 1.0   # transición entre repeticiones del bucle
 VOLUMEN = 0.5   # música al 50% (pedido de Bruno, 26/10/2026), después de nivelar
 FADE_IN = 1.5   # entrada suave de la música
 
-# segmentos con música (inicio, fin) en segundos; None = pista completa
-PISTAS = {
-    # medidos con silencedetect (-40 dB): todas traen ~1,1 s de silencio inicial; Interlude tiene 3 frases separadas por pausas
-    "04": dict(archivo="04_passionate_duelist.mp3", nombre="Passionate Duelist", segmentos=[(1.15, 95.9)]),
-    "06": dict(archivo="06_carefree_after_school.mp3", nombre="Carefree After School", segmentos=[(1.13, 178.3)]),
-    "14": dict(archivo="14_interlude.mp3", nombre="Interlude", segmentos=[(1.17, 6.40), (7.87, 13.58), (15.80, 20.42)]),
-}
-ORDEN_ROTACION = ["04", "06", "14"]
+# Catálogo: 40 canciones cortadas del mix de phonk de Bruno (3/12/2026), una por tema de la tracklist.
+# segmentos = (inicio, fin) de la música dentro de cada archivo, medidos a -40 dB.
+PISTAS = {p["id"]: dict(archivo=p["archivo"], nombre=f'{p["artista"]} - {p["titulo"]}',
+                        segmentos=[tuple(x) for x in p["segmentos"]])
+          for p in json.load(open(MUS / "catalogo.json", encoding="utf-8"))}
 
 def run(cmd):
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)

@@ -6,6 +6,9 @@
 >   TikTok https://www.tiktok.com/@vruno_/video/7715111104204082438 (uuid 4090060949276345240)
 >   YouTube https://www.youtube.com/shorts/iDCRoPKoXVA (uuid -1297447733874242125)
 >   Ojo: Shorts de 1–3 min con reclamo de Content ID quedan bloqueados en YouTube; revisar reclamos tras publicar.
+> 3/12/2026 17:46: especial Regional WCQ Ridgeland 2026 (29/11, 200 jugadores, top 8, 6 listas) PROGRAMADO vie 4/12 13:00, público,
+>   pista p23 (Devil's Holidays). TikTok uuid 5886908340729104742 · YouTube uuid -8240046634614698977.
+>   Tras publicarse: `python3 elegir_pista.py --confirmar "Ridgeland WCQ 2026"`.
 > Pendientes: inicio suave de canciones (desde el inicio vs. desde el ritmo fuerte; se enviaron ambas versiones el 3/12),
 >   borradores del 1/11, reagendar avisos semanales.
 
